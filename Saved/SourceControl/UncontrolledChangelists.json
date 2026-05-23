@@ -1,0 +1,52 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/src/games/testGame/Content/Maps/map_2d.umap",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_TilesMain_TileSet.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/TM_Stage.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/FB_Player_Idel.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/FB_Player_Fall.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/FB_Player_Run.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_13.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_12.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_11.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_10.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_9.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_8.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_7.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_6.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_5.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_4.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_3.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_2.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_1.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Sprites/Character_Sprite_0.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Flipbooks/FB_Player_Fall.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Flipbooks/FB_Player_Idel.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Flipbooks/FB_Player_JumpRise.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Flipbooks/FB_Player_Run.uasset",
+				"C:/src/games/testGame/Content/Blueprints/BP_Player.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Character/Character.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_BackgroundTrees.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_ForegroundTrees.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_Sky.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_TilesMain.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_Sky_TileSet.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_ForegroundTrees_TileSet.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_BackgroundTrees_TileSet.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_TilesMainPadded.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_SkyPadded.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_BackgroundTreesPadded.uasset",
+				"C:/src/games/testGame/Content/PaperAssets/Environment/T_ForegroundTreesPadded.uasset",
+				"C:/src/games/testGame/Content/Blueprints/GM_Platformer.uasset",
+				"C:/src/games/testGame/Content/Input/Actions/IA_Jump.uasset",
+				"C:/src/games/testGame/Content/Input/Actions/AI_Move.uasset",
+				"C:/src/games/testGame/Content/Input/IMC_Platforming.uasset"
+			]
+		}
+	]
+}
