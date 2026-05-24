@@ -1,6 +1,6 @@
-[11508:14636:0523/134723.727:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[11508:14128:0523/134723.757:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[11508:14636:0523/134723.766:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[17400:13316:0523/134728.484:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-8E1980E6F18302BB1EA64ABBA05D15EC will be ignored
-[11508:16316:0523/134731.366:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[11508:14636:0523/162110.816:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[1960:14704:0523/190723.713:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[1960:6136:0523/190723.749:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[1960:14704:0523/190723.764:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[3928:10248:0523/190727.695:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4213DD315A128E7C5ADF9D6735849CE3 will be ignored
+[1960:7808:0523/190731.460:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[1960:14704:0523/192639.606:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

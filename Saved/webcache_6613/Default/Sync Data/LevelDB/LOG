@@ -1,2 +1,3 @@
-2026/05/23-13:47:23.769 3730 Creating DB C:\src\games\testGame\Saved\webcache_6613\Default\Sync Data\LevelDB since it was missing.
-2026/05/23-13:47:23.786 3730 Reusing MANIFEST C:\src\games\testGame\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/05/23-19:07:23.771 1fe8 Reusing MANIFEST C:\src\games\testGame\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/05/23-19:07:23.772 1fe8 Recovering log #3
+2026/05/23-19:07:23.772 1fe8 Reusing old log C:\src\games\testGame\Saved\webcache_6613\Default\Sync Data\LevelDB/000003.log 
